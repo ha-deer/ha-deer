@@ -20,4 +20,4 @@ A product-minded Android engineer: I learn the problem first, then build the rig
   </tr>
 </table>
 
-<img src="assets/lock.svg" width="16" height="16" alt=""> Most of my work lives in **28 private repos**. The pinned ones below are public.
+<img src="assets/lock.svg" width="16" height="16" alt=""> Most of my work lives in **28 private repos**.
