@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://hadeer.dev">Portfolio</a> ·
-  <a href="https://hadeer.dev">Résumé</a> ·
   <a href="https://www.linkedin.com/in/hadeerkhalifa">LinkedIn</a>
 </p>
 
