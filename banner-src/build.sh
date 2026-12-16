@@ -3,7 +3,7 @@
 # Deer sits at CSS (620,36) inside the white tile; at 2x = (1240,72), scaled 2x with nearest-neighbour.
 set -e
 D=${0:A:h}; OUT=$D/../assets/banner.gif; TMP=$(mktemp -d)
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --disable-gpu --hide-scrollbars \
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --disable-gpu --user-data-dir=$TMP/chrome --hide-scrollbars \
   --force-device-scale-factor=2 --window-size=880,280 --virtual-time-budget=8000 \
   --screenshot=$TMP/bg.png "file://$D/banner.html" 2>/dev/null
 ffmpeg -v error -y -loop 1 -i $TMP/bg.png -i $D/deer-call.gif -filter_complex \
