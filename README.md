@@ -20,7 +20,7 @@ Product-minded Android / AI enablement engineer. 11+ years building real-time mo
 
 <table>
   <tr>
-    <td width="25%" valign="top"><img src="assets/tile-d.svg" width="44" height="44" alt="D"><br><b>Dialpad</b><br>Android calling tech lead</td>
+    <td width="25%" valign="top"><img src="assets/tile-d.svg" width="44" height="44" alt="D"><br><b>Dialpad</b><br>Android calling tech lead and AI enablement lead</td>
     <td width="25%" valign="top"><img src="assets/tile-m.svg" width="44" height="44" alt="M"><br><b>Manulife</b><br>mobile engineer, banking app</td>
     <td width="25%" valign="top"><img src="assets/tile-f.svg" width="44" height="44" alt="N"><br><b>North</b> (acquired by Google)<br>Android engineer, Focals smart glasses</td>
     <td width="25%" valign="top"><img src="assets/tile-o.svg" width="44" height="44" alt="O"><br><b>onsemi</b> R&amp;D<br>software engineer (tools): firmware-over-the-air, Android, SDK</td>
