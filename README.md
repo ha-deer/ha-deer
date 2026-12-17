@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Hadeer Khalifa. Product-minded Android / AI enablement engineer. 11+ years: real-time mobile systems and AI tooling. A pixel deer on a phone call.">
+  <img src="assets/banner.gif" width="100%" alt="Hadeer Khalifa. Senior Android / AI enablement engineer. Real-time mobile systems and AI tooling. A pixel deer on a phone call.">
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/hadeerkhalifa">LinkedIn</a>
 </p>
 
-Product-minded Android / AI enablement engineer. 11+ years building real-time mobile systems (calling, Bluetooth, smart glasses) and the AI tooling that gets teams shipping with AI.
+Senior Android / AI enablement engineer. I build real-time mobile systems (calling, Bluetooth, smart glasses) and the AI tooling that gets teams shipping with AI.
 
 ### What I do
 
