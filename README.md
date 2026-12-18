@@ -18,14 +18,7 @@ Senior Android / AI enablement engineer. I build real-time mobile systems (calli
 
 ### Where I've worked
 
-<table>
-  <tr>
-    <td width="25%" valign="top"><img src="assets/tile-d.svg" width="44" height="44" alt="D"><br><b>Dialpad</b><br>Android calling tech lead and AI enablement lead</td>
-    <td width="25%" valign="top"><img src="assets/tile-m.svg" width="44" height="44" alt="M"><br><b>Manulife</b><br>mobile engineer, banking app</td>
-    <td width="25%" valign="top"><img src="assets/tile-f.svg" width="44" height="44" alt="N"><br><b>North</b> (acquired by Google)<br>Android engineer, Focals smart glasses</td>
-    <td width="25%" valign="top"><img src="assets/tile-o.svg" width="44" height="44" alt="O"><br><b>onsemi</b> R&amp;D<br>software engineer (tools): firmware-over-the-air, Android, SDK</td>
-  </tr>
-</table>
+<img src="assets/work.gif" width="100%" alt="Where I've worked, latest first. Dialpad: promoted twice, from Android Engineer to Senior Android Engineer to tech lead for Android calling and AI enablement. Manulife: mobile engineer, banking app. North (acquired by Google): Android engineer, Focals smart glasses. onsemi R&D: software engineer (tools), firmware-over-the-air, Android, SDK.">
 
 ### Certifications
 
