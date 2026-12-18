@@ -21,17 +21,22 @@ await page.evaluate(() => document.fonts.ready);
 await page.waitForTimeout(500);
 
 await page.evaluate(() => window.render(1));
-await page.screenshot({ path: join(assets, 'work-2015.png') });
+await page.screenshot({ path: join(assets, 'work-history.png') });
 
 for (let i = 0; i < ANIM; i++) {
   await page.evaluate(p => window.render(p), i / (ANIM - 1));
   await page.screenshot({ path: join(tmp, `f${String(i).padStart(3, '0')}.png`) });
 }
+const what = await browser.newPage({ viewport: { width: 880, height: 404 }, deviceScaleFactor: 2 });
+await what.goto('file://' + join(here, 'what.html'));
+await what.evaluate(() => document.fonts.ready);
+await what.waitForTimeout(500);
+await what.screenshot({ path: join(assets, 'what-i-do.png') });
 await browser.close();
 
 // last frame repeated for the hold
 execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(FPS), '-i', join(tmp, 'f%03d.png'),
   '-filter_complex',
   `tpad=stop_mode=clone:stop=${HOLD},scale=1320:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96:stats_mode=full[p];[b][p]paletteuse=dither=none:diff_mode=rectangle`,
-  '-loop', '0', join(assets, 'work-2015.gif')]);
+  '-loop', '0', join(assets, 'work-history.gif')]);
 console.log('built work.png + work.gif');
