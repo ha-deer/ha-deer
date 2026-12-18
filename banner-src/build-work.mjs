@@ -27,11 +27,11 @@ for (let i = 0; i < ANIM; i++) {
   await page.evaluate(p => window.render(p), i / (ANIM - 1));
   await page.screenshot({ path: join(tmp, `f${String(i).padStart(3, '0')}.png`) });
 }
-const what = await browser.newPage({ viewport: { width: 880, height: 404 }, deviceScaleFactor: 2 });
+const what = await browser.newPage({ viewport: { width: 880, height: 526 }, deviceScaleFactor: 2 });
 await what.goto('file://' + join(here, 'what.html'));
 await what.evaluate(() => document.fonts.ready);
 await what.waitForTimeout(500);
-await what.screenshot({ path: join(assets, 'what-i-do.png') });
+await what.screenshot({ path: join(assets, 'who-i-am.png') });
 await browser.close();
 
 // last frame repeated for the hold
