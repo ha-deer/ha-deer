@@ -31,7 +31,7 @@ const what = await browser.newPage({ viewport: { width: 880, height: 526 }, devi
 await what.goto('file://' + join(here, 'what.html'));
 await what.evaluate(() => document.fonts.ready);
 await what.waitForTimeout(500);
-await what.screenshot({ path: join(assets, 'about.png') });
+await what.screenshot({ path: join(assets, 'intro.png') });
 await browser.close();
 
 // last frame repeated for the hold
