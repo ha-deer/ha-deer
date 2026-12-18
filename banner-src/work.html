@@ -12,6 +12,7 @@ html,body{margin:0;width:880px;height:316px;overflow:hidden;background:#fff}
 .dot.on{border-color:#FF7A45}
 .c{position:absolute;top:104px;width:190px;height:190px;box-sizing:border-box;background:#fff;border-radius:14px;padding:16px;
    box-shadow:0 1px 0 #E3E7F7,0 6px 18px rgba(43,80,230,.08)}
+.y{position:absolute;top:28px;right:16px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:#2B50E6;background:#EEF1FF;padding:3px 7px;border-radius:6px}
 .tile{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;
    font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:20px}
 .n{margin-top:12px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:21px;letter-spacing:-.01em;color:#141A33}
@@ -23,23 +24,23 @@ html,body{margin:0;width:880px;height:316px;overflow:hidden;background:#fff}
 </style></head><body>
 <div class="b">
  <div class="k">WHERE I'VE WORKED</div>
- <div class="k2">LATEST &rarr; EARLIER</div>
+ <div class="k2">2015 &rarr; NOW &middot; LATEST FIRST</div>
  <div class="line"></div><div class="fill" id="fill"></div>
  <div id="dots"></div><div id="cards"></div>
 </div>
 <script>
 const jobs=[
- {l:'D',bg:'#2B50E6',fg:'#fff',n:'Dialpad',s:'PROMOTED TWICE',steps:['Android Engineer','Senior Android Engineer','Tech lead: Android calling + AI enablement']},
- {l:'M',bg:'#FF7A45',fg:'#fff',n:'Manulife',s:'',r:'Mobile engineer, banking app'},
- {l:'N',bg:'#141A33',fg:'#fff',n:'North',s:'ACQUIRED BY GOOGLE',r:'Android engineer, Focals smart glasses'},
- {l:'O',bg:'#E4E9FF',fg:'#2B50E6',n:'onsemi',s:'R&D',r:'Software engineer (tools): firmware-over-the-air, Android, SDK'},
+ {l:'D',bg:'#2B50E6',fg:'#fff',y:'2020 – NOW',n:'Dialpad',s:'PROMOTED TWICE',steps:['Android Engineer','Senior Android Engineer','Tech lead: Android calling + AI enablement']},
+ {l:'M',bg:'#FF7A45',fg:'#fff',y:'2019 – 2020',n:'Manulife',s:'',r:'Mobile engineer, banking app'},
+ {l:'N',bg:'#141A33',fg:'#fff',y:'2018 – 2019',n:'North',s:'ACQUIRED BY GOOGLE',r:'Android engineer, Focals smart glasses'},
+ {l:'O',bg:'#E4E9FF',fg:'#2B50E6',y:'2015 – 2018',n:'onsemi',s:'R&D',r:'Software engineer (tools): firmware-over-the-air, Android, SDK'},
 ];
 const X=[36,250,464,678], CX=X.map(x=>x+95);
 const dots=document.getElementById('dots'), cards=document.getElementById('cards');
 jobs.forEach((j,i)=>{
  const d=document.createElement('div');d.className='dot';d.style.left=CX[i]+'px';dots.appendChild(d);
  const c=document.createElement('div');c.className='c';c.style.left=X[i]+'px';
- c.innerHTML=`<div class="tile" style="background:${j.bg};color:${j.fg}">${j.l}</div><div class="n">${j.n}</div><div class="s">${j.s}</div>${j.steps?j.steps.map((t,k)=>`<div class="st${k===j.steps.length-1?' top':''}">${t}</div>`).join(''):`<div class="r">${j.r}</div>`}`;
+ c.innerHTML=`<div class="y">${j.y}</div><div class="tile" style="background:${j.bg};color:${j.fg}">${j.l}</div><div class="n">${j.n}</div><div class="s">${j.s}</div>${j.steps?j.steps.map((t,k)=>`<div class="st${k===j.steps.length-1?' top':''}">${t}</div>`).join(''):`<div class="r">${j.r}</div>`}`;
  cards.appendChild(c);
 });
 const ease=t=>1-Math.pow(1-Math.min(Math.max(t,0),1),3);

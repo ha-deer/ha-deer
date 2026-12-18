@@ -13,7 +13,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const assets = join(here, '..', 'assets');
 const tmp = mkdtempSync(join(tmpdir(), 'work-'));
 
-const FPS = 20, ANIM = 22, HOLD = 50; // ~1.1 s draw, ~2.5 s hold
+const FPS = 20, ANIM = 56, HOLD = 160; // ~2.8 s draw, ~8 s hold
 const browser = await chromium.launch({ channel: 'chrome' });
 const page = await browser.newPage({ viewport: { width: 880, height: 316 }, deviceScaleFactor: 2 });
 await page.goto('file://' + join(here, 'work.html'));
