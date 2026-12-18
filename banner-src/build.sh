@@ -1,8 +1,8 @@
 #!/bin/zsh
-# Rebuilds assets/hero.gif: static banner (headless Chrome, 2x) + deer-call.gif frames overlaid.
+# Rebuilds assets/hero-banner.gif: static banner (headless Chrome, 2x) + deer-call.gif frames overlaid.
 # Deer sits at CSS (620,36) inside the white tile; at 2x = (1240,72), scaled 2x with nearest-neighbour.
 set -e
-D=${0:A:h}; OUT=$D/../assets/hero.gif; TMP=$(mktemp -d)
+D=${0:A:h}; OUT=$D/../assets/hero-banner.gif; TMP=$(mktemp -d)
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --disable-gpu --user-data-dir=$TMP/chrome --hide-scrollbars \
   --force-device-scale-factor=2 --window-size=880,280 --virtual-time-budget=8000 \
   --screenshot=$TMP/bg.png "file://$D/banner.html" 2>/dev/null
