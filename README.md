@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.linkedin.com/in/hadeerkhalifa"><img src="assets/hero-banner.gif" width="100%" alt="Hadeer Khalifa. Android Tech Lead / AI Enablement Lead. Real-time mobile systems and AI tooling. LinkedIn: linkedin.com/in/hadeerkhalifa. Claude Code certified (Anthropic badge). A pixel deer on a phone call."></a>
+  <a href="https://www.linkedin.com/in/hadeerkhalifa"><img src="assets/banner-hero.gif" width="100%" alt="Hadeer Khalifa. Android Tech Lead / AI Enablement Lead. Real-time mobile systems and AI tooling. LinkedIn: linkedin.com/in/hadeerkhalifa. Claude Code certified (Anthropic badge). A pixel deer on a phone call."></a>
 </p>
 
 <a href="https://hadeer.dev"><img src="assets/intro.png" width="100%" alt="Who I am: Android Tech Lead / AI Enablement Lead. Product-minded Android engineer. I build real-time mobile systems (calling, Bluetooth, smart glasses) and the AI tooling that gets teams shipping with AI. What I do: Android architecture: Kotlin, Coroutines, Flow, Compose; designs other platforms build on. IoT and real-time systems: Android Telecom, VoIP/SIP, WebRTC, Bluetooth LE. Speed and reliability: measure in production, fix the slowest step, prove it. AI enablement: Claude Code agents, hooks and MCP tools that work safely in a real codebase, and coaching teams to use them. Links to hadeer.dev."></a>
